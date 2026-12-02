@@ -1,4 +1,4 @@
-Hi, I'm Vaishnavi Bankar! 👩‍💻
+Hi, I'm Vaishnavi Aglave! 👩‍💻
 
 📊 Passionate Data Analytics Enthusiast | Problem Solver | Python & Power BI Learner
 ---
